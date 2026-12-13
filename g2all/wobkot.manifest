@@ -2,7 +2,7 @@ CACHE MANIFEST
 
 CACHE:
 ../style.css
-../bg.jpg
+../waves.svg
 goldhen_2.4b18.14.bin
 index.html
 wobkot\kernel.js
@@ -15,4 +15,3 @@ wobkot\ps4\impl.js
 
 NETWORK:
 *
-# saad-bg-v2 2026-12-13-1829
