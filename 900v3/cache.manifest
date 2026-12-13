@@ -2,7 +2,7 @@ CACHE MANIFEST
 
 CACHE: 
 ../style.css
-../bg.jpg
+../waves.svg
 app2usb.bin
 backup.bin
 disable-aslr.bin
@@ -63,4 +63,3 @@ webrte.bin
 
 NETWORK: 
 * 
-# saad-bg-v2 2026-12-13-1829
