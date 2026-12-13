@@ -49,7 +49,7 @@ body::before {
     height: 100%;
     z-index: 0;
     pointer-events: none;
-    background-image: url("bg.jpg");
+    background-image: url("waves.svg");
     background-position: center center;
     background-repeat: no-repeat;
     background-size: 100% 100%;
